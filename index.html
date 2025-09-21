@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Luis Fernando Riascos</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: #333;
+            min-height: 100vh;
+            padding-bottom: 40px;
+        }
+        
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .profile {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #1a2a6c;
+            margin-bottom: 20px;
+        }
+        
+        h1 {
+            color: #1a2a6c;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: #b21f1f;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+        
+        .subtitle {
+            color: #555;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto 25px;
+            line-height: 1.6;
+        }
+        
+        .intro {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            line-height: 1.6;
+        }
+        
+        .intro p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+        
+        .sena-logo {
+            width: 120px;
+            margin-top: 15px;
+        }
+        
+        .files-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+        
+        .file-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .file-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .card-header {
+            background: #1a2a6c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .card-body {
+            padding: 25px;
+        }
+        
+        .card-body p {
+            margin-bottom: 20px;
+            line-height: 1.6;
+            color: #555;
+        }
+        
+        .btn {
+            display: block;
+            text-align: center;
+            background: #b21f1f;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+            margin-top: 15px;
+        }
+        
+        .btn:hover {
+            background: #8a1a1a;
+        }
+        
+        .icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: #1a2a6c;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: white;
+            font-size: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            .files-container {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="https://upload.wikimedia.org/wikipedia/commons/8/83/Sena_Colombia_logo.svg" alt="Logo SENA" class="sena-logo">
+            <h1>Luis Fernando Riascos Martínez</h1>
+            <h2>Análisis y desarrollo de software</h2>
+            <p class="subtitle">Ficha: 3118548 | Instructor: Christian Manuel Puentes</p>
+            <p class="subtitle">Portafolio de evidencias del programa de formación</p>
+        </header>
+        
+        <div class="intro">
+            <p>My name is Luis Fernando Riascos. I study Analysis and Development of Software, and in this blog I want to present all the workshops we have done in the academic training. I will explain what they are about and also give a little of my personal opinion about these activities.</p>
+            <p>Each workshop was a new opportunity to learn English and also to practice important skills for my career. In this space, I want to share my experience, what I learned, and how these activities helped me improve step by step.</p>
+        </div>
+        
+        <div class="files-container">
+            <div class="file-card">
+                <div class="card-header">
+                    <h3>Video de presentación (GA1-240202501-AA1-EV02)</h3>
+                </div>
+                <div class="card-body">
+                    <div class="icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <p>It was a video where we presented a friend. In my case, I talked about a friend who studies physics. This activity was very good to learn how to speak about a person. I learned how to present and mention people and their actions using the correct grammar. It also helped me to practice pronunciation and feel more confident when talking about others in English.</p>
+                    <a href="video1.pdf" class="btn" target="_blank">Ver archivo PDF</a>
+                </div>
+            </div>
+            
+            <div class="file-card">
+                <div class="card-header">
+                    <h3>Folleto (GA1-240202501-AA1-EV03)</h3>
+                </div>
+                <div class="card-body">
+                    <div class="icon">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <p>In this workshop I learned about software analysis and development. I understood that software is very important today because it helps people and companies to work faster and better. I learned the main steps to create software: planning, analysis, design, development, testing, and maintenance.</p>
+                    <a href="folleto1.pdf" class="btn" target="_blank">Ver archivo PDF</a>
+                </div>
+            </div>
+            
+            <div class="file-card">
+                <div class="card-header">
+                    <h3>Crónica (GA2-240202501-AA1-EV03)</h3>
+                </div>
+                <div class="card-body">
+                    <div class="icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <p>This workshop was a good experience because I could practice my writing skills in English. I wrote a text about a football player that I like a lot, N'Golo Kanté, and I learned how to organize ideas and write about his life and values. The activity also helped me to connect with the contents of software analysis and development.</p>
+                    <a href="cronica1.pdf" class="btn" target="_blank">Ver archivo PDF</a>
+                </div>
+            </div>
+            
+            <div class="file-card">
+                <div class="card-header">
+                    <h3>Presentación (GA2-240202501-AA2-EV02)</h3>
+                </div>
+                <div class="card-body">
+                    <div class="icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <p>I really liked this workshop because I could show a very beautiful place where I live. It was not only fun, but I also learned to describe places and things using English grammar. With this activity, I practiced new vocabulary and sentences, and now I feel more confident when I write about my city or special places.</p>
+                    <a href="presentacion1.pdf" class="btn" target="_blank">Ver archivo PDF</a>
+                </div>
+            </div>
+            
+            <div class="file-card">
+                <div class="card-header">
+                    <h3>Documento escrito (GA2-240202501-AA2-EV03)</h3>
+                </div>
+                <div class="card-body">
+                    <div class="icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <p>This was one of my favorite workshops because I learned many useful things. I liked it a lot because it gave me many ideas to make my own portfolio. I practiced how to organize information, how to write simple texts in English, and how to show my skills in a clear way.</p>
+                    <a href="documento1.pdf" class="btn" target="_blank">Ver archivo PDF</a>
+                </div>
+            </div>
+            
+            <div class="file-card">
+                <div class="card-header">
+                    <h3>Entrevista virtual (GA2-240202501-AA1-EV02)</h3>
+                </div>
+                <div class="card-body">
+                    <div class="icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <p>This workshop was a simulation of an interview, and it helped me a lot to understand the questions and how to answer what is needed. I learned that an interview is not only about knowledge but also about showing my personality and communication. This activity gave me more confidence for the future.</p>
+                    <a href="entrevista1.pdf" class="btn" target="_blank">Ver archivo PDF</a>
+                </div>
+            </div>
+            
+            <div class="file-card">
+                <div class="card-header">
+                    <h3>Audio 1 (GA3-240202501-AA1-EV02)</h3>
+                </div>
+                <div class="card-body">
+                    <div class="icon">
+                        <i class="fas fa-microphone-alt"></i>
+                    </div>
+                    <p>I think this was the best workshop I did in my training, because I felt that I improved a lot. I practiced speaking and writing about attitudes, beliefs, and responsibilities in work and academic life. I learned that it is very important to have a positive attitude, to be responsible with tasks, and to keep learning every day.</p>
+                    <a href="audio2.pdf" class="btn" target="_blank">Ver archivo PDF</a>
+                </div>
+            </div>
+            
+            <div class="file-card">
+                <div class="card-header">
+                    <h3>Audio 2 (GA3-240202501-AA2-EV02)</h3>
+                </div>
+                <div class="card-body">
+                    <div class="icon">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                    <p>This workshop was about responsibility, flexibility, and clear goals in academic and work life. I learned the importance of self-direction, asking questions, adapting to changes, and staying organized to make good decisions. It was the most difficult workshop for me, but thanks to the teacher's feedback I could improve.</p>
+                    <a href="audio1.pdf" class="btn" target="_blank">Ver archivo PDF</a>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Servicio Nacional de Aprendizaje SENA - 2025</p>
+        </footer>
+    </div>
+</body>
+</html>
